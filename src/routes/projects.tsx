@@ -28,19 +28,21 @@ function ProjectsPage() {
   const [selectedCategory, setSelectedCategory] = useState<string>("all");
   const [searchQuery, setSearchQuery] = useState<string>("");
 
-  const categories = ["all", "Systems", "Full-Stack", "Tools", "Open Source"];
+  const categories = ["all", "Systems", "Full-Stack", "Tools"]; // "Open Source"
 
-  const filteredProjects = portfolioData.projects.filter((project: Project) => {
-    const matchesCategory =
-      selectedCategory === "all" || project.category === selectedCategory;
-    const matchesSearch =
-      project.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      project.description.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      project.tags.some((tag) =>
-        tag.toLowerCase().includes(searchQuery.toLowerCase()),
-      );
-    return matchesCategory && matchesSearch;
-  });
+  const filteredProjects = portfolioData.projects
+    .filter((project: Project) => {
+      const matchesCategory =
+        selectedCategory === "all" || project.category === selectedCategory;
+      const matchesSearch =
+        project.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
+        project.description.toLowerCase().includes(searchQuery.toLowerCase()) ||
+        project.tags.some((tag) =>
+          tag.toLowerCase().includes(searchQuery.toLowerCase()),
+        );
+      return matchesCategory && matchesSearch;
+    })
+    .sort((a, b) => b.date.getTime() - a.date.getTime());
 
   return (
     <PrimaryLayout>
@@ -123,6 +125,9 @@ function ProjectsPage() {
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-2">
                       <Badge variant="outline">{project.category}</Badge>
+                      {project.wasGroup && (
+                        <Badge variant="secondary">Team Project</Badge>
+                      )}
                       {project.featured && (
                         <Badge
                           variant="default"
@@ -132,7 +137,15 @@ function ProjectsPage() {
                         </Badge>
                       )}
                     </div>
-                    <Terminal className="w-4 h-4 text-muted-foreground" />
+                    <div className="flex items-center gap-2 text-xs text-muted-foreground">
+                      <span>
+                        {project.date.toLocaleDateString("en-US", {
+                          month: "short",
+                          year: "numeric",
+                        })}
+                      </span>
+                      <Terminal className="w-4 h-4" />
+                    </div>
                   </div>
 
                   <CardTitle className="text-xl">{project.title}</CardTitle>

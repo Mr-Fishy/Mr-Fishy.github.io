@@ -66,7 +66,7 @@ function AboutPage() {
               Hello! I'm <strong>{portfolioData.name}</strong>, Director of IT &
               Software at Garrett Integrated Systems and a Computer Science
               student at Seattle Pacific University (minoring in Interactive
-              Computing and Art).
+              Computing and Art and graduating June 2027).
             </p>
             <p className="text-muted-foreground text-sm sm:text-base">
               My engineering background spans enterprise systems architecture

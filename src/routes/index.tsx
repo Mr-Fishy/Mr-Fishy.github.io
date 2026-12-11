@@ -9,7 +9,7 @@ import {
   Layers,
   Sparkles,
 } from "lucide-react";
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+import { Avatar, AvatarImage } from "@/components/ui/avatar";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
@@ -84,9 +84,6 @@ function Home() {
             <div className="relative p-2 rounded-full bg-linear-to-tr from-teal-500/20 via-emerald-500/20 to-transparent border border-border shadow-xl">
               <Avatar className="w-36 h-36 sm:w-48 sm:h-48 rounded-full border-4 border-background">
                 <AvatarImage src="/ASSP-Portrait.png" alt={portfolioData.name} />
-                <AvatarFallback className="text-3xl font-bold">
-                  EF
-                </AvatarFallback>
               </Avatar>
             </div>
           </div>

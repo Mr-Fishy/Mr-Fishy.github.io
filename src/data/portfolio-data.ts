@@ -1,9 +1,11 @@
 export interface Project {
   id: string;
   title: string;
+  date: Date;
   tagline: string;
   description: string;
   category: "Full-Stack" | "Systems" | "Open Source" | "Tools";
+  wasGroup: boolean;
   featured: boolean;
   tags: string[];
   metrics?: string;
@@ -88,7 +90,7 @@ export const portfolioData: PortfolioData = {
   titles: [
     "Director of IT & Software",
     "System Designer",
-    "Developer",
+    "Developer, and Student",
   ],
   tagline:
     "Designing resilient software architectures, streamlining enterprise workflows, and building high-performance systems from embedded devices to the edge.",
@@ -291,11 +293,13 @@ export const portfolioData: PortfolioData = {
     {
       id: "falcon-racing-baja",
       title: "Falcon Racing SAE Embedded Telemetry",
+      date: new Date(2025, 4, 1),
       tagline:
         "Vehicle telemetry and embedded sensor integration for Baja SAE racing vehicle.",
       description:
         "Designed and led development of an embedded sensor monitoring system on a Baja SAE off-road race car to capture engine RPM, CVT temperature, and vital vehicle electrical interfaces under racing conditions.",
       category: "Systems",
+      wasGroup: true,
       featured: true,
       tags: ["C++", "Embedded Systems", "Hardware Sensors", "CAN Bus"],
       metrics: "Real-time telemetry on custom racing chassis",
@@ -304,12 +308,14 @@ export const portfolioData: PortfolioData = {
     {
       id: "fr-math",
       title: "Falcon Racing Drivetrain Tool (fr-math)",
+      date: new Date(2026, 9, 13),
       tagline:
         "High-precision race drivetrain analysis suite with interactive Canvas visualizers.",
       description:
         "Complete interactive mechanical engineering subsite evaluating AGMA 2001-D04 gear ratings with involute mesh rendering, two-support beam solver with synchronized 4-panel scrubber diagrams, ISO 281 rolling bearing life curves, 4-bar crank-rocker kinematics, and multi-stage ratio optimization.",
       category: "Tools",
-      featured: true,
+      wasGroup: false,
+      featured: false,
       tags: [
         "TypeScript",
         "React 19",
@@ -324,11 +330,13 @@ export const portfolioData: PortfolioData = {
     {
       id: "portfolio-worker",
       title: "evanjfish.app Portfolio",
+      date: new Date(2026, 11, 1),
       tagline:
         "Server-rendered edge application deployed on Cloudflare Workers.",
       description:
         "Modern, performant personal portfolio application built with TanStack Start, React 19, and Tailwind CSS v4. Pre-configured and compiled for Cloudflare Workers edge runtime serving evanjfish.app with instant load times.",
       category: "Full-Stack",
+      wasGroup: false,
       featured: true,
       tags: [
         "TanStack Start",
@@ -344,12 +352,14 @@ export const portfolioData: PortfolioData = {
     {
       id: "coreldraw-automation",
       title: "CorelDraw Automation & BoM Tools",
+      date: new Date(2024, 8, 1),
       tagline:
         "Custom workflow acceleration tools and BoM automation for technical manufacturing.",
       description:
         "Developed internal toolsets for Corel Draw utilizing Visual Basic scripts to automate drafting workflows, establish drawing templates, and standardize Bill of Materials (BoM) tracking.",
       category: "Tools",
-      featured: true,
+      wasGroup: false,
+      featured: false,
       tags: [
         "Visual Basic",
         "CorelDraw",
@@ -359,15 +369,17 @@ export const portfolioData: PortfolioData = {
       metrics: "Improved manufacturing drafting turnaround",
     },
     {
-      id: "ocean-engine",
-      title: "Ocean Game Engine",
+      id: "ocean-create",
+      title: "Ocean Create Ecosystem",
+      date: new Date(2027, 4, 31),
       tagline:
-        "Exploration of low-level graphics and systems game engine architecture.",
+        "Developing a software ecosystem enabling devs of all levels to build efficient software.",
       description:
-        "Collaborative systems programming project exploring core game engine architecture concepts, graphics rendering pipelines, entity-component systems, and low-level resource management.",
+        "Worked with and led a small team of student developers to build the Ocean Create ecosystem from the ground up. Containing a code editor, a custom langauage that can be interpreted and compiled, and an underlying runtime engine.",
       category: "Systems",
-      featured: false,
-      tags: ["C++", "Systems Architecture", "Game Engine", "OpenGL"]
+      wasGroup: true,
+      featured: true,
+      tags: ["Zig", "Systems Architecture", "Game Engine", "Graphics APIs", "Language Design"]
     },
   ],
   coursework: [
