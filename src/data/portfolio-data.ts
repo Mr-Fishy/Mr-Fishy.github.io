@@ -459,7 +459,7 @@ export const portfolioData: PortfolioData = {
       media: [
         {
           type: "gif",
-          url: "/Image-Sequence-Color.gif",
+          url: "/time/Image-Sequence-Color.gif",
           caption: "Colorized & Textured Expressive Line Animation",
           alt: "Color animation sequence",
         },
@@ -472,18 +472,18 @@ export const portfolioData: PortfolioData = {
     },
     {
       id: "time-photo-montage",
-      title: "Photo Montage: The Super Moment",
+      title: "Photo Montage: Catch",
       courseCode: "ART 1107",
       courseName: "Time",
       quarter: "Fall 2026",
       tagline:
         "Synthesizing person, site, and activity into a 'super moment' using emphasis and subordination through shape and color.",
       description:
-        "Complex portrait and photographic montage created for ART 1107 (Time). Composes 40+ images into a ",
+        "Complex portrait and photographic montage created for ART 1107 (Time), composing multiple sequential exposures of a game of catch at SPU's Tiffany Loop into a single unified moment.",
       longDescription: [
-        // "Synthesized multiple sequential exposures into a single unified 'super moment' on an oversized 3,000px+ Photoshop canvas.",
-        // "Applied the principles of emphasis and subordination through shape and color—foregrounding high-contrast juggling spheres and vivid autumn foliage while subordinating background SPU architecture.",
-        // "Explored the complex portrait of a performer where juggling serves as an active metaphor for temporal equilibrium and balancing dynamic forces across space and time.",
+        "Synthesized multiple sequential exposures into a single unified 'super moment' on a 3,000px+ Photoshop canvas.",
+        "Applied emphasis and subordination through shape and color—foregrounding crisp white baseballs and vibrant autumn foliage.",
+        "Explored complex portraiture across duration, capturing the back-and-forth motion of catch between participants.",
       ],
       category: "Interactive Art",
       featured: true,
@@ -498,15 +498,90 @@ export const portfolioData: PortfolioData = {
       media: [
         {
           type: "image",
-          url: "/time-montage.webp",
-          caption: "Composite Photo Montage: The Super Moment across SPU campus lawn",
+          url: "/time/time-montage.webp",
+          caption: "Composite Photo Montage: Catch at SPU Tiffany Loop",
           alt: "Photo Montage showing catch being played on SPU campus",
         },
       ],
       keyOutcomes: [
-        // "3,000px+ Photoshop composite orchestrating a 'super moment'",
-        // "Application of emphasis and subordination through shape and color",
-        // "Complex portraiture uniting person, site, and activity through temporal metaphor",
+        "3,000px+ Photoshop composite orchestrating a 'super moment'",
+        "Application of emphasis and subordination through shape and color",
+        "Complex portraiture uniting person, site, and activity across time",
+      ],
+    },
+    {
+      id: "time-one-minute-sculptures",
+      title: "One Minute Sculptures",
+      courseCode: "ART 1107",
+      courseName: "Time",
+      quarter: "Fall 2026",
+      tagline:
+        "Poetic bodily representations combining subject, site, and everyday objects to materialize personal ethical stances.",
+      description:
+        "Two-part performance art and photographic study exploring burden, fragile balance, and imperfect self-protection through sixty-second physical gestures.",
+      longDescription: [
+        "Staged 'Overburdened' in the SPU Art Department using drawn instruction cards, a front-worn heavy backpack, and a balanced cup.",
+        "Documented a complementary kitchen-floor sculpture exploring thin boundaries, vulnerability, and domestic tension.",
+        "Developed nine symbolic bodily gestures rooted in the themes of Stable, Vulnerable, and Contort.",
+      ],
+      category: "Interactive Art",
+      featured: true,
+      tags: ["Performance Art", "Sculpture", "Photography", "Conceptual Art"],
+      deliverables: [
+        {
+          label: "View Sculptures & Statement",
+          url: "/coursework/time/one-minute-sculptures",
+          type: "demo",
+        },
+      ],
+      media: [
+        {
+          type: "image",
+          url: "/time/one-minute-final-active.jpg",
+          caption: "Overburdened: Activated in the SPU Art Department",
+          alt: "Participant activating Overburdened with a front-worn backpack and cup balanced on the neck",
+        },
+      ],
+      keyOutcomes: [
+        "Realized instructional and photographic one-minute sculptures",
+        "Nine gesture studies across Stable, Vulnerable, and Contort",
+        "Artist statement connecting physical posture to ethical truths",
+      ],
+    },
+    {
+      id: "time-serial-sequence",
+      title: "Serial Sequence",
+      courseCode: "ART 1107",
+      courseName: "Time",
+      quarter: "Fall 2026",
+      tagline:
+        "A one-minute dream narrative contrasting two distinct types of time using 24+ still images and sound.",
+      description:
+        "Sequential moving-image project edited from shared still photography across nine camera angles, combining varied frame pacing, stop-motion/live-motion, and layered audio.",
+      longDescription: [
+        "Sequenced 24+ still frames with varying durations to contrast two distinct modes of time centered around a dream.",
+        "Incorporated all nine required camera angles from extreme close-up and bird's-eye view to establishing shots and B-roll.",
+        "Layered diegetic and added sound design within a tight one-minute runtime.",
+      ],
+      category: "Interactive Art",
+      featured: true,
+      tags: ["Sequential Art", "Video Editing", "Sound Design", "Stop Motion"],
+      deliverables: [
+        {
+          label: "Watch Sequence & Breakdown",
+          url: "/coursework/time/serial-sequence",
+          type: "demo",
+        },
+        {
+          label: "Watch on YouTube",
+          url: "https://www.youtube.com/watch?v=vWyfqCH6Atk",
+          type: "demo",
+        },
+      ],
+      keyOutcomes: [
+        "One-minute dream sequence with dual temporal pacing",
+        "Coverage of all 9 required camera angles and shot types",
+        "Integrated sound design and stop-motion / live-motion transition",
       ],
     },
   ],

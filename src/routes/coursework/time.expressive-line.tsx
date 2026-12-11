@@ -37,7 +37,7 @@ export default function ExpressiveLinePage() {
             </Link>
           </Button>
 
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
             <Button
               variant="outline"
               size="sm"
@@ -45,7 +45,27 @@ export default function ExpressiveLinePage() {
               className="text-xs h-7 gap-1 text-muted-foreground hover:text-foreground"
             >
               <Link to="/coursework/time/photo-montage">
-                View Photo Montage Project →
+                Photo Montage →
+              </Link>
+            </Button>
+            <Button
+              variant="outline"
+              size="sm"
+              asChild
+              className="text-xs h-7 gap-1 text-muted-foreground hover:text-foreground"
+            >
+              <Link to="/coursework/time/one-minute-sculptures">
+                One Minute Sculptures →
+              </Link>
+            </Button>
+            <Button
+              variant="outline"
+              size="sm"
+              asChild
+              className="text-xs h-7 gap-1 text-muted-foreground hover:text-foreground"
+            >
+              <Link to="/coursework/time/serial-sequence">
+                Serial Sequence →
               </Link>
             </Button>
             <Badge variant="secondary" className="font-mono text-xs">
@@ -184,7 +204,7 @@ export default function ExpressiveLinePage() {
                 </div>
                 <div className="relative bg-black/90 p-4 sm:p-6 flex items-center justify-center min-h-85">
                   <img
-                    src="/Image-Sequence-BW.gif"
+                    src="/time/Image-Sequence-BW.gif"
                     alt="Black and White Expressive Line Animation Sequence"
                     className="max-h-95 w-auto rounded shadow-2xl object-contain mx-auto"
                   />
@@ -213,7 +233,7 @@ export default function ExpressiveLinePage() {
                 </div>
                 <div className="relative bg-black/90 p-4 sm:p-6 flex items-center justify-center min-h-85">
                   <img
-                    src="/Image-Sequence-Color.gif"
+                    src="/time/Image-Sequence-Color.gif"
                     alt="Color and Textured Expressive Line Animation Sequence"
                     className="max-h-95 w-auto rounded shadow-2xl object-contain mx-auto"
                   />
@@ -243,7 +263,7 @@ export default function ExpressiveLinePage() {
               </div>
               <div className="bg-black/95 p-6 sm:p-10 flex items-center justify-center">
                 <img
-                  src="/Image-Sequence-BW.gif"
+                  src="/time/Image-Sequence-BW.gif"
                   alt="Black and White Expressive Line Animation Sequence"
                   className="max-h-110 w-auto rounded-lg shadow-2xl object-contain"
                 />
@@ -277,7 +297,7 @@ export default function ExpressiveLinePage() {
               </div>
               <div className="bg-black/95 p-6 sm:p-10 flex items-center justify-center">
                 <img
-                  src="/Image-Sequence-Color.gif"
+                  src="/time/Image-Sequence-Color.gif"
                   alt="Color Expressive Line Animation Sequence"
                   className="max-h-110 w-auto rounded-lg shadow-2xl object-contain"
                 />

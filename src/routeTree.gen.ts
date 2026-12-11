@@ -17,7 +17,9 @@ import { Route as CourseworkIndexRouteImport } from './routes/coursework/index'
 import { Route as InteractiveIndexRouteImport } from './routes/interactive/index'
 import { Route as InteractiveFrMathRouteImport } from './routes/interactive/fr-math'
 import { Route as CourseworkTimeExpressiveLineRouteImport } from './routes/coursework/time.expressive-line'
+import { Route as CourseworkTimeOneMinuteSculpturesRouteImport } from './routes/coursework/time.one-minute-sculptures'
 import { Route as CourseworkTimePhotoMontageRouteImport } from './routes/coursework/time.photo-montage'
+import { Route as CourseworkTimeSerialSequenceRouteImport } from './routes/coursework/time.serial-sequence'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -60,10 +62,22 @@ const CourseworkTimeExpressiveLineRoute =
     path: '/coursework/time/expressive-line',
     getParentRoute: () => rootRouteImport,
   } as any)
+const CourseworkTimeOneMinuteSculpturesRoute =
+  CourseworkTimeOneMinuteSculpturesRouteImport.update({
+    id: '/coursework/time/one-minute-sculptures',
+    path: '/coursework/time/one-minute-sculptures',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const CourseworkTimePhotoMontageRoute =
   CourseworkTimePhotoMontageRouteImport.update({
     id: '/coursework/time/photo-montage',
     path: '/coursework/time/photo-montage',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const CourseworkTimeSerialSequenceRoute =
+  CourseworkTimeSerialSequenceRouteImport.update({
+    id: '/coursework/time/serial-sequence',
+    path: '/coursework/time/serial-sequence',
     getParentRoute: () => rootRouteImport,
   } as any)
 
@@ -76,7 +90,9 @@ export interface FileRoutesByFullPath {
   '/coursework/': typeof CourseworkIndexRoute
   '/interactive/': typeof InteractiveIndexRoute
   '/coursework/time/expressive-line': typeof CourseworkTimeExpressiveLineRoute
+  '/coursework/time/one-minute-sculptures': typeof CourseworkTimeOneMinuteSculpturesRoute
   '/coursework/time/photo-montage': typeof CourseworkTimePhotoMontageRoute
+  '/coursework/time/serial-sequence': typeof CourseworkTimeSerialSequenceRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -87,7 +103,9 @@ export interface FileRoutesByTo {
   '/coursework': typeof CourseworkIndexRoute
   '/interactive': typeof InteractiveIndexRoute
   '/coursework/time/expressive-line': typeof CourseworkTimeExpressiveLineRoute
+  '/coursework/time/one-minute-sculptures': typeof CourseworkTimeOneMinuteSculpturesRoute
   '/coursework/time/photo-montage': typeof CourseworkTimePhotoMontageRoute
+  '/coursework/time/serial-sequence': typeof CourseworkTimeSerialSequenceRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -99,7 +117,9 @@ export interface FileRoutesById {
   '/coursework/': typeof CourseworkIndexRoute
   '/interactive/': typeof InteractiveIndexRoute
   '/coursework/time/expressive-line': typeof CourseworkTimeExpressiveLineRoute
+  '/coursework/time/one-minute-sculptures': typeof CourseworkTimeOneMinuteSculpturesRoute
   '/coursework/time/photo-montage': typeof CourseworkTimePhotoMontageRoute
+  '/coursework/time/serial-sequence': typeof CourseworkTimeSerialSequenceRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -112,7 +132,9 @@ export interface FileRouteTypes {
     | '/coursework/'
     | '/interactive/'
     | '/coursework/time/expressive-line'
+    | '/coursework/time/one-minute-sculptures'
     | '/coursework/time/photo-montage'
+    | '/coursework/time/serial-sequence'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -123,7 +145,9 @@ export interface FileRouteTypes {
     | '/coursework'
     | '/interactive'
     | '/coursework/time/expressive-line'
+    | '/coursework/time/one-minute-sculptures'
     | '/coursework/time/photo-montage'
+    | '/coursework/time/serial-sequence'
   id:
     | '__root__'
     | '/'
@@ -134,7 +158,9 @@ export interface FileRouteTypes {
     | '/coursework/'
     | '/interactive/'
     | '/coursework/time/expressive-line'
+    | '/coursework/time/one-minute-sculptures'
     | '/coursework/time/photo-montage'
+    | '/coursework/time/serial-sequence'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -146,7 +172,9 @@ export interface RootRouteChildren {
   CourseworkIndexRoute: typeof CourseworkIndexRoute
   InteractiveIndexRoute: typeof InteractiveIndexRoute
   CourseworkTimeExpressiveLineRoute: typeof CourseworkTimeExpressiveLineRoute
+  CourseworkTimeOneMinuteSculpturesRoute: typeof CourseworkTimeOneMinuteSculpturesRoute
   CourseworkTimePhotoMontageRoute: typeof CourseworkTimePhotoMontageRoute
+  CourseworkTimeSerialSequenceRoute: typeof CourseworkTimeSerialSequenceRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -207,11 +235,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CourseworkTimeExpressiveLineRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/coursework/time/one-minute-sculptures': {
+      id: '/coursework/time/one-minute-sculptures'
+      path: '/coursework/time/one-minute-sculptures'
+      fullPath: '/coursework/time/one-minute-sculptures'
+      preLoaderRoute: typeof CourseworkTimeOneMinuteSculpturesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/coursework/time/photo-montage': {
       id: '/coursework/time/photo-montage'
       path: '/coursework/time/photo-montage'
       fullPath: '/coursework/time/photo-montage'
       preLoaderRoute: typeof CourseworkTimePhotoMontageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/coursework/time/serial-sequence': {
+      id: '/coursework/time/serial-sequence'
+      path: '/coursework/time/serial-sequence'
+      fullPath: '/coursework/time/serial-sequence'
+      preLoaderRoute: typeof CourseworkTimeSerialSequenceRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
@@ -226,7 +268,10 @@ const rootRouteChildren: RootRouteChildren = {
   CourseworkIndexRoute: CourseworkIndexRoute,
   InteractiveIndexRoute: InteractiveIndexRoute,
   CourseworkTimeExpressiveLineRoute: CourseworkTimeExpressiveLineRoute,
+  CourseworkTimeOneMinuteSculpturesRoute:
+    CourseworkTimeOneMinuteSculpturesRoute,
   CourseworkTimePhotoMontageRoute: CourseworkTimePhotoMontageRoute,
+  CourseworkTimeSerialSequenceRoute: CourseworkTimeSerialSequenceRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

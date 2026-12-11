@@ -48,7 +48,7 @@ export default function PhotoMontagePage() {
             </Link>
           </Button>
 
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
             <Button
               variant="outline"
               size="sm"
@@ -56,7 +56,17 @@ export default function PhotoMontagePage() {
               className="text-xs h-7 gap-1 text-muted-foreground hover:text-foreground"
             >
               <Link to="/coursework/time/expressive-line">
-                View Expressive Line Project →
+                Expressive Line →
+              </Link>
+            </Button>
+            <Button
+              variant="outline"
+              size="sm"
+              asChild
+              className="text-xs h-7 gap-1 text-muted-foreground hover:text-foreground"
+            >
+              <Link to="/coursework/time/one-minute-sculptures">
+                One Minute Sculptures →
               </Link>
             </Button>
             <Badge variant="secondary" className="font-mono text-xs">
@@ -191,11 +201,15 @@ export default function PhotoMontagePage() {
               </p>
               <p>
                 <strong className="text-foreground">Constructing the "Super Moment":</strong>{" "}
-                
+                Multiple sequential captures of the throw and catch were layered
+                onto a single 3,000px+ canvas so the ball's arc and the players'
+                shifting postures read simultaneously across one continuous scene.
               </p>
               <p>
                 <strong className="text-foreground">Emphasis &amp; Subordination through Shape and Color:</strong>{" "}
-                
+                High-contrast white baseballs and saturated autumn foliage pull
+                the viewer's eye along the trajectory of play, while surrounding
+                campus architecture is subordinated into a quiet contextual frame.
               </p>
             </CardContent>
           </Card>
@@ -349,8 +363,8 @@ export default function PhotoMontagePage() {
                 }`}
               >
                 <img
-                  src="/time-montage.webp"
-                  alt="Juggling sequence deconstruction across Seattle Pacific University Campus"
+                  src="/time/time-montage.webp"
+                  alt="Composite montage of a game of catch at Seattle Pacific University Tiffany Loop"
                   className="w-full h-auto rounded shadow-2xl object-contain border border-white/10"
                 />
               </div>
@@ -360,10 +374,11 @@ export default function PhotoMontagePage() {
             <CardContent className="p-5 border-t border-border bg-card/30 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs sm:text-sm text-muted-foreground">
               <p>
                 <strong className="text-foreground">Visual Trajectory &amp; Flow:</strong>{" "}
-                
+                Sequential exposures trace the arc of the ball between both
+                participants across SPU&apos;s Tiffany Loop.
               </p>
               <a
-                href="/time-montage.webp"
+                href="/time/time-montage.webp"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-1.5 text-primary hover:underline shrink-0 text-xs font-semibold"
@@ -382,7 +397,8 @@ export default function PhotoMontagePage() {
               Assignment Workflow &amp; Execution Stages
             </h2>
             <p className="text-xs sm:text-sm text-muted-foreground">
-              
+              From on-site motion capture at Tiffany Loop to final Photoshop
+              compositing.
             </p>
           </div>
 
@@ -400,11 +416,12 @@ export default function PhotoMontagePage() {
                 Subject, Site &amp; Motion Burst
               </h3>
               <p className="text-xs text-muted-foreground leading-relaxed">
-                
+                Captured sequential frames of a game of catch at SPU&apos;s
+                Tiffany Loop, adapting direction and participation on-site.
               </p>
               <div className="text-[11px] text-muted-foreground border-t border-border/40 pt-2 flex items-center gap-1.5">
                 <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
-                <span></span>
+                <span>Consistent tripod framing &amp; exposure</span>
               </div>
             </div>
 
@@ -421,11 +438,12 @@ export default function PhotoMontagePage() {
                 Photoshop Canvas &amp; Hierarchy
               </h3>
               <p className="text-xs text-muted-foreground leading-relaxed">
-                
+                Masked and aligned selected moments onto a 3,000px+ canvas,
+                balancing highlights and tonal continuity across plates.
               </p>
               <div className="text-[11px] text-muted-foreground border-t border-border/40 pt-2 flex items-center gap-1.5">
                 <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
-                <span></span>
+                <span>3,000px+ high-resolution composite</span>
               </div>
             </div>
 
@@ -442,11 +460,12 @@ export default function PhotoMontagePage() {
                 Super Moment &amp; Reflection
               </h3>
               <p className="text-xs text-muted-foreground leading-relaxed">
-                
+                Refined color contrast and shape hierarchy so the ball&apos;s
+                flight unifies multiple instants into one cohesive portrait.
               </p>
               <div className="text-[11px] text-muted-foreground border-t border-border/40 pt-2 flex items-center gap-1.5">
                 <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
-                <span></span>
+                <span>Emphasis &amp; subordination realized</span>
               </div>
             </div>
           </div>
